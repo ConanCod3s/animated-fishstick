@@ -4,7 +4,7 @@ AquaGuard is an AI-integrated aquarium monitoring application developed as part 
 
 **Live Application:** [AquaGuard](https://aquaguard-ai-worker.conancod3s.workers.dev/)
 
-**Version:** v1.2.0
+**Version:** v1.1.3
 
 ## Project Scope
 

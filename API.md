@@ -9,7 +9,7 @@ The AquaGuard API runs on Cloudflare Workers and connects the frontend to Fireba
 - Production: `https://aquaguard-ai-worker.conancod3s.workers.dev`
 - Local development (default): `http://localhost:8787`
 
-Use the Worker URL configured for the current environment. The frontend uses `VITE_AI_WORKER_URL`. The production address is documented in the project README; live availability has not been verified as part of this documentation review.
+Use the Worker URL configured for the current environment. The frontend uses `VITE_AI_WORKER_URL`. The production address is documented in the project README. The deployed health endpoint was verified successfully; however, live authenticated chat and support ticket creation were not independently verified during this documentation review.
 
 ## Authentication
 
